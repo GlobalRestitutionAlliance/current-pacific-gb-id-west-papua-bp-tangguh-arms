@@ -1,8 +1,8 @@
-# moana-melanesia-gb-id-west-papua-bp-tangguh-arms-master-litigation
+# pacific-gb-west-papua-bp-tangguh-arms-master-litigation
 
 **Track:** `Current` (Track B) - **Continent:** `pacific` - **Offending nation:** `GB` - **Location:** `ID-West-Papua` (Tangguh / Bintuni Bay) - **Event:** BP Tangguh LNG displacement & emissions + UK government arms exports/training linked to Indonesian forces
 
-This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `moana-melanesia-us-id-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
+This repository is a **GRA Track-B per-nation foundation repo**, created 2026-12-18 by the owner-directed split of `pacific-us-west-papua-december-2026-unrest-master-litigation` (whose offending nation is `US` / Freeport-McMoRan as main culprit). Naming contract v1: see `GlobalRestitutionAlliance/ops-meta-repo-registry`.
 
 ## Scope
 
