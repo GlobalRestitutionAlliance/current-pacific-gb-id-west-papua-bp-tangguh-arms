@@ -1,6 +1,6 @@
 # Actor Register — United Kingdom (BP Tangguh LNG & Military Support)
 
-> **Repo split provenance (owner directive 2026-12-18):** claims OT-01..03 were carved out of `other_actors.md` in `pacific-us-west-papua-december-2026-unrest-master-litigation` (row A-49/A-50/A-57 of its actors registry migrated with them). Claim IDs OT-01..03 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. Theater: **West Papua only** (no PNG items in this repo).
+> **Repo split provenance (owner directive 2026-12-18):** claims OT-01..03 were carved out of `other_actors.md` in `pacific-us-west-papua-master-litigation` (row A-49/A-50/A-57 of its actors registry migrated with them). Claim IDs OT-01..03 are **stable** - never reused or renumbered; the US repo's `claim_register.md` keeps pointer rows. Theater: **West Papua only** (no PNG items in this repo).
 
 West Papua's militarization and resource extraction involve a broader web of European and Western actors (per source material). This register covers the United Kingdom.
 
